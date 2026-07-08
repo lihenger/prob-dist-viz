@@ -1,0 +1,17 @@
+{
+  "distribution_type": "normal",
+  "display_name": "正态分布",
+  "is_discrete": false,
+  "params": {
+    "mu": 0.0,
+    "sigma": 1.0
+  },
+  "domain": [
+    -4.0,
+    4.0
+  ],
+  "mode": "catalog",
+  "raw_formula": null,
+  "source_input": "标准正态分布",
+  "warnings": []
+}

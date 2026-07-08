@@ -1,0 +1,16 @@
+{
+  "distribution_type": "chi_square",
+  "display_name": "卡方分布",
+  "is_discrete": false,
+  "params": {
+    "k": 3.0
+  },
+  "domain": [
+    0.0,
+    12.797958971132712
+  ],
+  "mode": "catalog",
+  "raw_formula": null,
+  "source_input": "",
+  "warnings": []
+}

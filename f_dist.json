@@ -1,0 +1,17 @@
+{
+  "distribution_type": "f",
+  "display_name": "F 分布",
+  "is_discrete": false,
+  "params": {
+    "d1": 1.0,
+    "d2": 2.0
+  },
+  "domain": [
+    0.0,
+    12.0
+  ],
+  "mode": "catalog",
+  "raw_formula": null,
+  "source_input": "",
+  "warnings": []
+}
